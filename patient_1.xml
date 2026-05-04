@@ -1,0 +1,22 @@
+
+<PatientProfile>
+<Info>
+<FullName>احمد الكيلاني</FullName>
+<Address>نابلس </Address>
+<Mobile>098765789</Mobile>
+</Info>
+<VisitsHistory>
+<Visit>
+<Date>2026-05-04</Date>
+<Diagnosis>التهاب حلق</Diagnosis>
+<Treatment>Antibiotics</Treatment>
+<Allergies>لا يوجد</Allergies>
+</Visit>
+<Visit>
+<Date>2026-05-05</Date>
+<Diagnosis>انفلونزا موسمية</Diagnosis>
+<Treatment>Panadol Rest</Treatment>
+<Allergies>لا يوجد</Allergies>
+</Visit>
+</VisitsHistory>
+</PatientProfile>
